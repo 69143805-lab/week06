@@ -1,0 +1,21 @@
+h1{
+    color: #10c3e2;
+}
+
+.while{
+    color: honeydew;
+}
+
+
+body {
+  background-color: lightblue;
+}
+
+.box {
+    width: 200px;
+    padding: 20px;
+    border: 5px solid navy; 
+    margin: 15px;
+    background-color: azure;
+
+}
